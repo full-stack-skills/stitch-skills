@@ -126,6 +126,7 @@ Servers
 .claude
 .claude/
 AGENTS.md
+!/AGENTS.md
 CLAUDE.md
 .agentscope/
 .mimocode/
@@ -169,3 +170,12 @@ demos/**/*.mp4
 
 # Standalone preview capability-alignment baseline
 !skills/stitch-ui-preview/assets/device-preview/review/alignment-baseline/baseline.json
+
+# Portable React preview: source lockfiles and verified static build.
+!skills/stitch-ui-preview/assets/device-preview/frontend/package.json
+!skills/stitch-ui-preview/assets/device-preview/frontend/package-lock.json
+!skills/stitch-ui-preview/assets/device-preview/frontend/dist/
+!skills/stitch-ui-preview/assets/device-preview/frontend/dist/**
+!skills/stitch-ui-preview/assets/vanilla-reference-20260930/review/alignment-baseline/baseline.json
+!skills/stitch-ui-preview/assets/device-preview/frontend/evidence/*.json
+!skills/stitch-ui-preview/assets/device-preview/frontend/src/device_presets.json
