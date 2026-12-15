@@ -1,6 +1,6 @@
 # uView 2.0 Component API (Stitch conversion reference)
 
-Aligned with [full-stack-skills/uview-vue2](https://github.com/partme-ai/full-stack-skills/tree/main/skills/uview-vue2) and [uView 2.0 docs](https://www.uviewui.com/components/intro.html). Stitch HTML → uni-app + Vue 2 + uView 2 uses component prefix `u-`. Runs in **uni-app pages** (`<view>` root).
+Aligned with `vue-2-uview` (`npx skills add full-stack-skills/uview-skills --skill vue-2-uview`) and [uView 2.0 docs](https://www.uviewui.com/components/intro.html). Stitch HTML → uni-app + Vue 2 + uView 2 uses component prefix `u-`. Runs in **uni-app pages** (`<view>` root).
 
 ## Common conventions
 

@@ -1,6 +1,6 @@
 # Layui-Vue Component API (Stitch conversion reference)
 
-Aligned with [full-stack-skills/layui-vue3](https://github.com/partme-ai/full-stack-skills/tree/main/skills/layui-vue3) and [Layui-Vue docs](https://www.layui-vue.com/zh-CN/components). Stitch HTML → Vue 3 + Layui-Vue uses component prefix `lay-` (e.g. `<lay-button>`, `<lay-input>`).
+Aligned with `vue-3-layui` (`npx skills add full-stack-skills/vue-ui-skills --skill vue-3-layui`) and [Layui-Vue docs](https://www.layui-vue.com/zh-CN/components). Stitch HTML → Vue 3 + Layui-Vue uses component prefix `lay-` (e.g. `<lay-button>`, `<lay-input>`).
 
 ## Common conventions
 

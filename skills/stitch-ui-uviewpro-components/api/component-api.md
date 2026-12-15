@@ -1,6 +1,6 @@
 # uView Pro Component API (Stitch conversion reference)
 
-Aligned with [full-stack-skills/uview-pro-vue3](https://github.com/partme-ai/full-stack-skills/tree/main/skills/uview-pro-vue3) and [uView Pro docs](https://uviewpro.cn/zh/components/intro.html). uView Pro uses the **u-** prefix (same as uView 2; package is `uview-pro`, Vue 3). Use **rpx** for typography/spacing and **&lt;script setup&gt;**.
+Aligned with `vue-3-uview-pro` (`npx skills add full-stack-skills/uview-skills --skill vue-3-uview-pro`) and [uView Pro docs](https://uviewpro.cn/zh/components/intro.html). uView Pro uses the **u-** prefix (same as uView 2; package is `uview-pro`, Vue 3). Use **rpx** for typography/spacing and **&lt;script setup&gt;**.
 
 ## Common conventions
 

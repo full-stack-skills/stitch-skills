@@ -204,7 +204,7 @@ If a required field is missing, **re-invoke** `stitch-design-spec` with the obse
 
 ## Anti-Patterns (Strict Prohibitions)
 *   ⛔ **NO FAKE SUCCESS**: If you didn't get a real API response, do not say "Project Created".
-*   ⛔ **NO APP SCAFFOLDING**: Do not invoke any external project scaffolding skills (e.g., `uniappx-project-creator`, `flutter-project-creater`, `react-native-project-creater`) and do not run scripts to create codebases.
+*   ⛔ **NO APP SCAFFOLDING**: Do not invoke any external project scaffolding skills (e.g., `uniappx-project-creator`, `flutter-project-creator`, `react-native-project-creator`) and do not run scripts to create codebases.
 *   ⛔ **NO CODING**: Do not write Vue/React/HTML code in this flow. This skill is for **Design Generation** only.
 *   ⛔ **NO CONFUSION**: A "Stitch Project" is a design workspace, NOT a code repository.
 

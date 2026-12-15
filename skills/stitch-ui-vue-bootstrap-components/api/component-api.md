@@ -1,6 +1,6 @@
 # Bootstrap Vue Component API (Stitch conversion reference)
 
-Aligned with [full-stack-skills/bootstrap-vue3](https://github.com/partme-ai/full-stack-skills/tree/main/skills/bootstrap-vue3) and official docs. Use for precise Stitch HTML → Vue SFC mapping.
+Aligned with `vue-3-bootstrap` (`npx skills add full-stack-skills/vue-ui-skills --skill vue-3-bootstrap`) and official docs. Use for precise Stitch HTML → Vue SFC mapping.
 
 ## Common conventions
 

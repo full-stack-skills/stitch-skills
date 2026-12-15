@@ -1,6 +1,6 @@
 # Vant Vue 3 Component API (Stitch conversion reference)
 
-Aligned with [full-stack-skills/vant-vue3](https://github.com/partme-ai/full-stack-skills/tree/main/skills/vant-vue3) and [Vant docs](https://vant-ui.github.io/vant/#/zh-CN). Stitch HTML → Vue 3 + Vant 4 uses component prefix `van-`. **Mobile-first** (375px base).
+Aligned with `vue-3-vant` (`npx skills add full-stack-skills/vue-ui-skills --skill vue-3-vant`) and [Vant docs](https://vant-ui.github.io/vant/#/zh-CN). Stitch HTML → Vue 3 + Vant 4 uses component prefix `van-`. **Mobile-first** (375px base).
 
 ## Common conventions
 
